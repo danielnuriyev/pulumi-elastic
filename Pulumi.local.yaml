@@ -1,0 +1,7 @@
+config:
+  pulumi-elastic:kubeconfig: ../pulumi-kind/.kubeconfig
+  pulumi-elastic:namespace: elastic
+  pulumi-elastic:serviceName: elastic
+  pulumi-elastic:image: docker.elastic.co/elasticsearch/elasticsearch:8.15.3
+  pulumi-elastic:heapSize: 512m
+encryptionsalt: v1:lZROs609QYY=:v1:ZCsyPlBKaYVwvdKO:4L+jSGzMKltdoQoGREIcHmAHgtLdCA==

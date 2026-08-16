@@ -1,0 +1,2 @@
+# Deprecated: deployment uses native Kubernetes resources in __main__.py.
+# Bitnami chart images are no longer available on Docker Hub for local Kind use.
